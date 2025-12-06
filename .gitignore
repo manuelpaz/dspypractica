@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+.venv/
+
+# Environment variables (MUY IMPORTANTE para no subir claves)
+.env
+*.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# DSPy specific (si genera logs o cache local)
+dspy_cache/
+*.jsonl
+
+# OS specific
+.DS_Store
+Thumbs.db
